@@ -1,0 +1,18 @@
+{
+  "name": "فاتورتي — فاتورة وإيصال عربي",
+  "short_name": "فاتورتي",
+  "description": "مولّد فواتير وإيصالات عربي للموبايل: بلا تسجيل، شغال أوفلاين، اطبع PDF أو ابعت صورة على واتساب.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f4f6f8",
+  "theme_color": "#0f766e",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
