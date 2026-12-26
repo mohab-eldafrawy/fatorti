@@ -3269,15 +3269,20 @@ function bind() {
   // دفتر — عملاء
   $('#add-client').addEventListener('click', () => {
     const n = $('#nc-name').value.trim(); if (!n) return toast('اكتب اسم العميل');
-    S.clients.push({ id: uid(), name: n, phone: $('#nc-phone').value.trim() });
+    const phone = $('#nc-phone').value.trim();
+    const ex = (S.clients || []).find((c) => c.name.trim() === n);
+    if (ex) { if (phone) ex.phone = phone; }
+    else S.clients.push({ id: uid(), name: n, phone });
     $('#nc-name').value = ''; $('#nc-phone').value = '';
-    save(); renderBook(); renderChips(); toast('العميل اتضاف');
+    save(); renderBook(); renderChips(); toast(ex ? 'العميل موجود — اتحدّث' : 'العميل اتضاف');
   });
   $('#add-service').addEventListener('click', () => {
     const d = $('#ns-d').value.trim(); if (!d) return toast('اكتب وصف الخدمة');
-    S.services.push({ id: uid(), d, p: Number($('#ns-p').value) || 0 });
+    const price = Number($('#ns-p').value) || 0;
+    const exs = (S.services || []).find((x) => x.d.trim() === d);
+    if (exs) exs.p = price; else S.services.push({ id: uid(), d, p: price });
     $('#ns-d').value = ''; $('#ns-p').value = '';
-    save(); renderBook(); renderChips(); toast('الخدمة اتضافت');
+    save(); renderBook(); renderChips(); toast(exs ? 'الخدمة موجودة — اتحدّث سعرها' : 'الخدمة اتضافت');
   });
   $('#clients-list').addEventListener('click', (e) => {
     const u = e.target.closest('[data-use-client]');
