@@ -27,7 +27,7 @@ html,body{margin:0;padding:0}
 body{
   font-family:Cairo,system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif;
   background:var(--bg); color:var(--ink); font-size:16px; line-height:1.55;
-  padding-bottom:calc(150px + env(safe-area-inset-bottom));
+  padding-bottom:calc(175px + env(safe-area-inset-bottom));
   -webkit-text-size-adjust:100%;
 }
 .hidden{display:none!important}
@@ -94,6 +94,7 @@ button.mini{border:1px solid var(--line);background:#fff;color:var(--brand);bord
 /* ---------- totals ---------- */
 .sum{margin-top:12px;border-top:1px dashed var(--line);padding-top:10px}
 .trow{display:flex;justify-content:space-between;gap:10px;font-size:14.5px;padding:4px 0;color:#334155}
+.trow>span:last-child{white-space:nowrap;font-variant-numeric:tabular-nums}
 .trow.grand{font-size:17px;font-weight:700;color:var(--ink);border-top:1px solid var(--line);margin-top:6px;padding-top:9px}
 .words-live{margin-top:8px;background:#f8fafc;border-radius:12px;padding:9px 11px;font-size:12.5px;color:#475569;line-height:1.7}
 
@@ -137,7 +138,9 @@ button:disabled{opacity:.6}
 table.items{width:100%;border-collapse:collapse;margin-top:12px;font-size:12px;table-layout:fixed}
 table.items th{background:var(--brand);color:#fff;font-weight:600;padding:8px 6px;font-size:11.5px}
 table.items td{padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top;word-wrap:break-word}
-table.items .num{text-align:center;width:58px}
+table.items .num{text-align:center;width:52px;white-space:nowrap}
+table.items th:first-child,table.items td:first-child{width:26px;color:#94a3b8;font-size:10px}
+table.items td:nth-child(4),table.items td:nth-child(5){font-variant-numeric:tabular-nums}
 table.items td.desc{text-align:right}
 table.items .strong{font-weight:700}
 table.items .empty-row{text-align:center;color:var(--muted);padding:16px}
@@ -204,8 +207,9 @@ table.items .empty-row{text-align:center;color:var(--muted);padding:16px}
   .grid{grid-template-columns:1fr 1fr}
   .sheet{padding:13px 12px 10px;font-size:12px}
   .biz-name{font-size:17px}
-  .qr svg{width:78px;height:78px}
-  table.items .num{width:46px}
+  .qr svg{width:74px;height:74px}
+  table.items .num{width:48px;font-size:11px}
+  .totals{max-width:215px}
 }
 </style>
 </head>
