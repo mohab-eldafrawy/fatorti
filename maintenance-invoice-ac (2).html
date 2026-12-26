@@ -1,0 +1,186 @@
+---
+permalink: /maintenance-invoice-ac/
+title: "فاتورة صيانة وتكييف جاهزة — بنود وأسعار"
+---
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>فاتورة صيانة وتكييف جاهزة — بنود وأسعار</title>
+<meta name="description" content="فاتورة فني تكييف وصيانة: تنظيف، شحن فريون، قطع غيار، مصنعية — بنود جاهزة وضريبة ١٤٪ وطباعة فورية.">
+<link rel="canonical" href="https://mohab-eldafrawy.github.io/fatorti/maintenance-invoice-ac/">
+<meta name="theme-color" content="#0f766e">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="فاتورتي">
+<link rel="manifest" href="/fatorti/manifest.json">
+<link rel="apple-touch-icon" href="/fatorti/icon-192.png">
+<link rel="icon" href="/fatorti/icon-192.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="فاتورتي">
+<meta property="og:title" content="فاتورة صيانة وتكييف جاهزة — بنود وأسعار">
+<meta property="og:description" content="فاتورة فني تكييف وصيانة: تنظيف، شحن فريون، قطع غيار، مصنعية — بنود جاهزة وضريبة ١٤٪ وطباعة فورية.">
+<meta property="og:url" content="https://mohab-eldafrawy.github.io/fatorti/maintenance-invoice-ac/">
+<meta property="og:locale" content="ar_EG">
+<link rel="stylesheet" href="/fatorti/app.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "فاتورة صيانة وتكييف — فاتورتي", "url": "https://mohab-eldafrawy.github.io/fatorti/maintenance-invoice-ac/", "applicationCategory": "BusinessApplication", "operatingSystem": "Android, iOS, Windows", "inLanguage": "ar", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EGP"}, "publisher": {"@type": "Organization", "name": "فاتورتي", "url": "https://mohab-eldafrawy.github.io/fatorti/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "فاتورتي", "item": "https://mohab-eldafrawy.github.io/fatorti/"}, {"@type": "ListItem", "position": 2, "name": "الدليل", "item": "https://mohab-eldafrawy.github.io/fatorti/guide/"}, {"@type": "ListItem", "position": 3, "name": "فاتورة صيانة وتكييف", "item": "https://mohab-eldafrawy.github.io/fatorti/maintenance-invoice-ac/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "أكتب موديل التكييف فين؟", "acceptedAnswer": {"@type": "Answer", "text": "في وصف البند، مثال: «مكثف ١.٥ حصان — كاريير ٣٥»."}}, {"@type": "Question", "name": "الزيارة بتتحسب إزاي؟", "acceptedAnswer": {"@type": "Answer", "text": "ضيف بند «انتقال/زيارة» بسعرها لو بتاخد رسوم انتقال."}}, {"@type": "Question", "name": "ينفع أطبع نسخة للعميل وأنا واقف عنده؟", "acceptedAnswer": {"@type": "Answer", "text": "أيوه — من الموبايل مباشرة، من غير نت."}}]}]}</script>
+</head>
+<body class="landing">
+<header class="topbar">
+  <a class="home" href="/fatorti/"><div class="logo">ف</div>
+  <div>
+    <div class="brand-name">فاتورتي</div>
+    <div class="sub">فاتورة وإيصال عربي — من غير نت</div>
+  </div></a>
+</header>
+
+<main>
+  <!-- ============ الفاتورة ============ -->
+  <section id="view-form" class="view">
+    <div class="card">
+      <div class="card-head"><span class="ci">🏪</span><h2>بياناتك</h2><span class="hint">بتتحفظ لوحدها</span></div>
+      <div class="grid">
+        <label class="f wide"><span>اسم المحل / الفني</span><input id="biz-name" placeholder="مثال: ورشة النور للسباكة" autocomplete="organization"></label>
+        <label class="f"><span>الموبايل</span><input id="biz-phone" inputmode="tel" placeholder="01xxxxxxxxx"></label>
+        <label class="f"><span>الرقم الضريبي <i>(اختياري)</i></span><input id="biz-tax" inputmode="numeric"></label>
+        <label class="f wide"><span>العنوان</span><input id="biz-addr" placeholder="المحافظة - المنطقة - الشارع"></label>
+        <label class="f wide"><span>السجل التجاري <i>(اختياري)</i></span><input id="biz-cr" inputmode="numeric"></label>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-head"><span class="ci">👤</span><h2>العميل</h2></div>
+      <div class="grid">
+        <label class="f"><span>اسم العميل</span><input id="cl-name" placeholder="مثال: أ. محمد سعيد"></label>
+        <label class="f"><span>موبايل العميل</span><input id="cl-phone" inputmode="tel" placeholder="اختياري"></label>
+      </div>
+      <div class="chips" id="client-chips"></div>
+    </div>
+
+    <div class="card">
+      <div class="card-head"><span class="ci">🧾</span><h2>الفاتورة</h2></div>
+      <div class="grid">
+        <label class="f"><span>رقم الفاتورة</span><input id="inv-no" inputmode="numeric"></label>
+        <label class="f"><span>التاريخ</span><input id="inv-date" type="date"></label>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-head"><span class="ci">📋</span><h2>البنود</h2><span class="hint" id="items-count"></span></div>
+      <div id="items"></div>
+      <button class="ghost wide" id="add-item">+ بند جديد</button>
+      <div class="chips" id="service-chips"></div>
+      <datalist id="services-dl"></datalist>
+    </div>
+
+    <div class="card">
+      <div class="card-head"><span class="ci">🧮</span><h2>الحساب</h2></div>
+      <div class="grid">
+        <label class="f"><span>خصم</span>
+          <div class="with-unit"><input id="disc" inputmode="decimal" value="0">
+            <select id="disc-unit" style="width:78px;padding:9px 6px;font-size:13.5px"><option value="egp">ج.م</option><option value="pct">%</option></select>
+          </div>
+        </label>
+        <label class="f"><span>ضريبة القيمة المضافة</span>
+          <div class="with-unit"><input id="vat-rate" inputmode="decimal" value="14"><span class="unit">%</span></div>
+        </label>
+      </div>
+      <div style="margin-top:10px">
+        <label style="display:flex;align-items:center;gap:8px;font-size:13.5px;color:#334155">
+          <input type="checkbox" id="vat-on" checked style="width:18px;height:18px;accent-color:#0f766e"> ضريبة مفعّلة
+        </label>
+      </div>
+      <div class="sum" id="sum"></div>
+      <div class="words-live" id="words-live"></div>
+    </div>
+  </section>
+
+  <!-- ============ الدفتر ============ -->
+  <section id="view-book" class="view hidden">
+    <div class="book-tabs">
+      <button data-book="clients" class="on">العملاء</button>
+      <button data-book="services">خدماتي</button>
+    </div>
+    <div class="card" id="book-clients">
+      <div class="card-head"><span class="ci">👥</span><h2>عملاء محفوظين</h2></div>
+      <div class="grid">
+        <label class="f"><span>اسم العميل</span><input id="nc-name" placeholder="اسم"></label>
+        <label class="f"><span>الموبايل</span><input id="nc-phone" inputmode="tel" placeholder="01xxxxxxxxx"></label>
+      </div>
+      <button class="ghost wide" id="add-client" style="margin-top:10px">+ ضيف عميل</button>
+      <div id="clients-list" style="margin-top:6px"></div>
+    </div>
+    <div class="card hidden" id="book-services">
+      <div class="card-head"><span class="ci">🛠️</span><h2>خدماتي وأسعاري</h2></div>
+      <div class="grid">
+        <label class="f wide"><span>الخدمة</span><input id="ns-d" placeholder="مثال: تركيب سخان"></label>
+        <label class="f"><span>السعر</span><input id="ns-p" inputmode="decimal" placeholder="0"></label>
+      </div>
+      <button class="ghost wide" id="add-service" style="margin-top:10px">+ ضيف خدمة</button>
+      <div id="services-list" style="margin-top:6px"></div>
+    </div>
+  </section>
+
+  <!-- ============ محفوظة ============ -->
+  <section id="view-saved" class="view hidden">
+    <div class="card">
+      <div class="card-head"><span class="ci">🗂️</span><h2>فواتير محفوظة</h2><span class="hint">على الجهاز</span></div>
+      <div id="saved-list"></div>
+    </div>
+  </section>
+
+  <!-- ============ المعاينة ============ -->
+  <section id="view-preview" class="view hidden">
+    <div class="preview-bar">
+      <button id="back-edit">✎ تعديل</button>
+      <div class="grow"></div>
+      <button id="new-inv">+ فاتورة جديدة</button>
+    </div>
+    <div id="sheet-wrap"></div>
+    <div class="actions">
+      <button class="primary" id="print-btn">اطبع / PDF</button>
+      <button class="whatsapp" id="wa-btn">ابعت على واتساب (صورة)</button>
+    </div>
+  </section>
+</main>
+
+<div class="actionbar" id="actionbar">
+  <div class="inner"><button class="primary" id="preview-btn">شوف الفاتورة</button></div>
+</div>
+
+
+<div class="modal hidden" id="modal">
+  <div class="modal-card">
+    <h3>الصورة جاهزة</h3>
+    <img id="modal-img" alt="صورة الفاتورة">
+    <div class="modal-note" id="modal-note"></div>
+    <div class="modal-actions">
+      <a class="primary" id="modal-dl" download>تنزيل الصورة</a>
+      <a class="whatsapp" id="modal-wa" target="_blank" rel="noopener">افتح واتساب</a>
+      <button class="ghost wide" id="modal-close">تمام</button>
+    </div>
+  </div>
+</div>
+<div id="toast"></div>
+
+<article class="page-content">
+  <nav class="crumbs"><a href="/fatorti/">فاتورتي</a> › <a href="/fatorti/guide/">الدليل</a> › <span>فاتورة صيانة وتكييف</span></nav>
+  <h1>فاتورة صيانة وتكييف</h1>
+  <p class="lede">شغل التكييف بيتقسم لقطع غيار ومصنعية، والعميل بيسأل دايمًا: دفعت فلوس في إيه؟ الفاتورة دي بتفصل البنود عشان محدش يختلف، وبتطلع في نفس اليوم من على الموبايل.</p>
+  <h2>الخطوات</h2>
+  <ol><li>اكتب اسمك أو اسم الورشة ورقمك — العميل بيتصل بالرقم ده تاني.</li><li>اسم العميل ورقمه، ورقم الفاتورة.</li><li>افصل كل حاجة: قطعة الغيار بسعرها، المصنعية لوحدها، والزيارة لو في رسوم انتقال.</li><li>لو الضمان على القطعة، اكتبه في وصف البند («ضمان ٦ شهور»).</li><li>اطبع نسخة للعميل وصوّرها على واتساب للتوثيق.</li></ol>
+  <h2>بنود جاهزة تبدأ بيها</h2>
+  <div class="sample"><table><tbody><tr><td>تنظيف وحدة داخلية + خارجية</td><td>٣٠٠</td></tr><tr><td>شحن فريون R22</td><td>٤٥٠</td></tr><tr><td>مكثف ١.٥ حصان</td><td>٩٥٠</td></tr><tr><td>مصنعية تركيب مكثف</td><td>٢٠٠</td></tr></tbody></table></div>
+  <h2>أخطاء بتتكرر</h2>
+  <ul><li>دمج القطعة والمصنعية في سطر واحد — العميل مش بيعرف يفرق بينهم.</li><li>فاتورة من غير ذكر مدة الضمان.</li><li>عدم كتابة موديل الجهاز — بيوفر وقت في الزيارة الجاية.</li></ul>
+  <h2>أسئلة شائعة</h2>
+  <details><summary>أكتب موديل التكييف فين؟</summary><p>في وصف البند، مثال: «مكثف ١.٥ حصان — كاريير ٣٥».</p></details><details><summary>الزيارة بتتحسب إزاي؟</summary><p>ضيف بند «انتقال/زيارة» بسعرها لو بتاخد رسوم انتقال.</p></details><details><summary>ينفع أطبع نسخة للعميل وأنا واقف عنده؟</summary><p>أيوه — من الموبايل مباشرة، من غير نت.</p></details>
+  <div class="cta">الأداة فوق ↑ — اكتب بياناتك والبنود، والفاتورة تطلع مطبوعة أو صورة على واتساب في دقيقة.</div>
+  <h2>صفحات تانية تفيك</h2>
+  <ul class="related"><li><a href="/fatorti/invoice-for-electrician/">فاتورة كهربائي<span>فاتورة فني كهرباء: نقاط، خامات، مصنعية، لوحة توزيع — نموذج جاهز يطلع PDF أو صورة واتساب.…</span></a></li><li><a href="/fatorti/invoice-for-plumber/">فاتورة سباك<span>فاتورة سباك جاهزة: قطع غيار، مصنعية، زيارة — بنود نموذجية وأسعار وطباعة فورية من الموبايل.…</span></a></li><li><a href="/fatorti/invoice-for-car-workshop/">فاتورة ورشة سيارات<span>فاتورة ورشة سيارات: قطعة الغيار، المصنعية، الزيت، والضمان — نموذج جاهز بضريبة ١٤٪ وطباعة ف…</span></a></li></ul>
+</article>
+<footer class="site-foot">أداة مجانية من <a href="/fatorti/">«فاتورتي»</a> · <a href="/fatorti/guide/">كل الصفحات</a><br>فاتورة وإيصال جاهز للطباعة — مفيش اعتماد من أي جهة ومفيش إرسال لأي منظومة.</footer>
+<script src="/fatorti/qrcode.js"></script>
+<script src="/fatorti/app.js"></script>
+</body>
+</html>

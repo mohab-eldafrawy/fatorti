@@ -1,0 +1,186 @@
+---
+permalink: /invoice-for-tutor/
+title: "فاتورة مدرس خصوصي — دروس شهرية"
+---
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>فاتورة مدرس خصوصي — دروس شهرية</title>
+<meta name="description" content="فاتورة مدرس: عدد الحصص، سعر الحصة، الشهر، والخصم — نموذج جاهز يبعته واتساب لولي الأمر.">
+<link rel="canonical" href="https://mohab-eldafrawy.github.io/fatorti/invoice-for-tutor/">
+<meta name="theme-color" content="#0f766e">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="فاتورتي">
+<link rel="manifest" href="/fatorti/manifest.json">
+<link rel="apple-touch-icon" href="/fatorti/icon-192.png">
+<link rel="icon" href="/fatorti/icon-192.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="فاتورتي">
+<meta property="og:title" content="فاتورة مدرس خصوصي — دروس شهرية">
+<meta property="og:description" content="فاتورة مدرس: عدد الحصص، سعر الحصة، الشهر، والخصم — نموذج جاهز يبعته واتساب لولي الأمر.">
+<meta property="og:url" content="https://mohab-eldafrawy.github.io/fatorti/invoice-for-tutor/">
+<meta property="og:locale" content="ar_EG">
+<link rel="stylesheet" href="/fatorti/app.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "فاتورة مدرس خصوصي — فاتورتي", "url": "https://mohab-eldafrawy.github.io/fatorti/invoice-for-tutor/", "applicationCategory": "BusinessApplication", "operatingSystem": "Android, iOS, Windows", "inLanguage": "ar", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EGP"}, "publisher": {"@type": "Organization", "name": "فاتورتي", "url": "https://mohab-eldafrawy.github.io/fatorti/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "فاتورتي", "item": "https://mohab-eldafrawy.github.io/fatorti/"}, {"@type": "ListItem", "position": 2, "name": "الدليل", "item": "https://mohab-eldafrawy.github.io/fatorti/guide/"}, {"@type": "ListItem", "position": 3, "name": "فاتورة مدرس خصوصي", "item": "https://mohab-eldafrawy.github.io/fatorti/invoice-for-tutor/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "أقدر أعمل فاتورة لمجموعة؟", "acceptedAnswer": {"@type": "Answer", "text": "أيوه، بند لكل طالب أو فاتورة واحدة باسم المجموعة."}}, {"@type": "Question", "name": "الضريبة؟", "acceptedAnswer": {"@type": "Answer", "text": "الدروس الخصوصية مش بضاعة؛ سيب الضريبة مقفولة إلا لو محاسبك قال غير كده."}}, {"@type": "Question", "name": "أبعت لولي الأمر إزاي؟", "acceptedAnswer": {"@type": "Answer", "text": "زر «ابعت على واتساب» بيطلع صورة جاهزة، وتقدر تفتح شات الرقم المسجل."}}]}]}</script>
+</head>
+<body class="landing">
+<header class="topbar">
+  <a class="home" href="/fatorti/"><div class="logo">ف</div>
+  <div>
+    <div class="brand-name">فاتورتي</div>
+    <div class="sub">فاتورة وإيصال عربي — من غير نت</div>
+  </div></a>
+</header>
+
+<main>
+  <!-- ============ الفاتورة ============ -->
+  <section id="view-form" class="view">
+    <div class="card">
+      <div class="card-head"><span class="ci">🏪</span><h2>بياناتك</h2><span class="hint">بتتحفظ لوحدها</span></div>
+      <div class="grid">
+        <label class="f wide"><span>اسم المحل / الفني</span><input id="biz-name" placeholder="مثال: ورشة النور للسباكة" autocomplete="organization"></label>
+        <label class="f"><span>الموبايل</span><input id="biz-phone" inputmode="tel" placeholder="01xxxxxxxxx"></label>
+        <label class="f"><span>الرقم الضريبي <i>(اختياري)</i></span><input id="biz-tax" inputmode="numeric"></label>
+        <label class="f wide"><span>العنوان</span><input id="biz-addr" placeholder="المحافظة - المنطقة - الشارع"></label>
+        <label class="f wide"><span>السجل التجاري <i>(اختياري)</i></span><input id="biz-cr" inputmode="numeric"></label>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-head"><span class="ci">👤</span><h2>العميل</h2></div>
+      <div class="grid">
+        <label class="f"><span>اسم العميل</span><input id="cl-name" placeholder="مثال: أ. محمد سعيد"></label>
+        <label class="f"><span>موبايل العميل</span><input id="cl-phone" inputmode="tel" placeholder="اختياري"></label>
+      </div>
+      <div class="chips" id="client-chips"></div>
+    </div>
+
+    <div class="card">
+      <div class="card-head"><span class="ci">🧾</span><h2>الفاتورة</h2></div>
+      <div class="grid">
+        <label class="f"><span>رقم الفاتورة</span><input id="inv-no" inputmode="numeric"></label>
+        <label class="f"><span>التاريخ</span><input id="inv-date" type="date"></label>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-head"><span class="ci">📋</span><h2>البنود</h2><span class="hint" id="items-count"></span></div>
+      <div id="items"></div>
+      <button class="ghost wide" id="add-item">+ بند جديد</button>
+      <div class="chips" id="service-chips"></div>
+      <datalist id="services-dl"></datalist>
+    </div>
+
+    <div class="card">
+      <div class="card-head"><span class="ci">🧮</span><h2>الحساب</h2></div>
+      <div class="grid">
+        <label class="f"><span>خصم</span>
+          <div class="with-unit"><input id="disc" inputmode="decimal" value="0">
+            <select id="disc-unit" style="width:78px;padding:9px 6px;font-size:13.5px"><option value="egp">ج.م</option><option value="pct">%</option></select>
+          </div>
+        </label>
+        <label class="f"><span>ضريبة القيمة المضافة</span>
+          <div class="with-unit"><input id="vat-rate" inputmode="decimal" value="14"><span class="unit">%</span></div>
+        </label>
+      </div>
+      <div style="margin-top:10px">
+        <label style="display:flex;align-items:center;gap:8px;font-size:13.5px;color:#334155">
+          <input type="checkbox" id="vat-on" checked style="width:18px;height:18px;accent-color:#0f766e"> ضريبة مفعّلة
+        </label>
+      </div>
+      <div class="sum" id="sum"></div>
+      <div class="words-live" id="words-live"></div>
+    </div>
+  </section>
+
+  <!-- ============ الدفتر ============ -->
+  <section id="view-book" class="view hidden">
+    <div class="book-tabs">
+      <button data-book="clients" class="on">العملاء</button>
+      <button data-book="services">خدماتي</button>
+    </div>
+    <div class="card" id="book-clients">
+      <div class="card-head"><span class="ci">👥</span><h2>عملاء محفوظين</h2></div>
+      <div class="grid">
+        <label class="f"><span>اسم العميل</span><input id="nc-name" placeholder="اسم"></label>
+        <label class="f"><span>الموبايل</span><input id="nc-phone" inputmode="tel" placeholder="01xxxxxxxxx"></label>
+      </div>
+      <button class="ghost wide" id="add-client" style="margin-top:10px">+ ضيف عميل</button>
+      <div id="clients-list" style="margin-top:6px"></div>
+    </div>
+    <div class="card hidden" id="book-services">
+      <div class="card-head"><span class="ci">🛠️</span><h2>خدماتي وأسعاري</h2></div>
+      <div class="grid">
+        <label class="f wide"><span>الخدمة</span><input id="ns-d" placeholder="مثال: تركيب سخان"></label>
+        <label class="f"><span>السعر</span><input id="ns-p" inputmode="decimal" placeholder="0"></label>
+      </div>
+      <button class="ghost wide" id="add-service" style="margin-top:10px">+ ضيف خدمة</button>
+      <div id="services-list" style="margin-top:6px"></div>
+    </div>
+  </section>
+
+  <!-- ============ محفوظة ============ -->
+  <section id="view-saved" class="view hidden">
+    <div class="card">
+      <div class="card-head"><span class="ci">🗂️</span><h2>فواتير محفوظة</h2><span class="hint">على الجهاز</span></div>
+      <div id="saved-list"></div>
+    </div>
+  </section>
+
+  <!-- ============ المعاينة ============ -->
+  <section id="view-preview" class="view hidden">
+    <div class="preview-bar">
+      <button id="back-edit">✎ تعديل</button>
+      <div class="grow"></div>
+      <button id="new-inv">+ فاتورة جديدة</button>
+    </div>
+    <div id="sheet-wrap"></div>
+    <div class="actions">
+      <button class="primary" id="print-btn">اطبع / PDF</button>
+      <button class="whatsapp" id="wa-btn">ابعت على واتساب (صورة)</button>
+    </div>
+  </section>
+</main>
+
+<div class="actionbar" id="actionbar">
+  <div class="inner"><button class="primary" id="preview-btn">شوف الفاتورة</button></div>
+</div>
+
+
+<div class="modal hidden" id="modal">
+  <div class="modal-card">
+    <h3>الصورة جاهزة</h3>
+    <img id="modal-img" alt="صورة الفاتورة">
+    <div class="modal-note" id="modal-note"></div>
+    <div class="modal-actions">
+      <a class="primary" id="modal-dl" download>تنزيل الصورة</a>
+      <a class="whatsapp" id="modal-wa" target="_blank" rel="noopener">افتح واتساب</a>
+      <button class="ghost wide" id="modal-close">تمام</button>
+    </div>
+  </div>
+</div>
+<div id="toast"></div>
+
+<article class="page-content">
+  <nav class="crumbs"><a href="/fatorti/">فاتورتي</a> › <a href="/fatorti/guide/">الدليل</a> › <span>فاتورة مدرس خصوصي</span></nav>
+  <h1>فاتورة مدرس خصوصي</h1>
+  <p class="lede">المدرس الخصوصي بيحصّل شهريًا من عشرات الأسر، والورقة اللي بتوضح عدد الحصص والمبلغ بتقلل مكالمات «فاضل إيه». الفاتورة دي بتطلع في دقيقة من الموبايل.</p>
+  <h2>الخطوات</h2>
+  <ol><li>اسمك والمادة في «بيانات المحل».</li><li>اسم الطالب أو ولي الأمر.</li><li>بند: «رياضيات — ٨ حصص × ١٥٠».</li><li>لو في خصم للأخوة أو الدفع المقدم، حطه.</li><li>ابعت صورة الفاتورة على واتساب لولي الأمر.</li></ol>
+  <h2>بنود جاهزة تبدأ بيها</h2>
+  <div class="sample"><table><tbody><tr><td>رياضيات — ٨ حصص × ١٥٠</td><td>١٢٠٠</td></tr><tr><td>ملازم وامتحانات</td><td>١٥٠</td></tr></tbody></table></div>
+  <h2>أخطاء بتتكرر</h2>
+  <ul><li>تحصيل من غير ورقة — بعد شهر مفيش إثبات.</li><li>عدم كتابة الشهر أو الفترة.</li><li>نسيان الحصص الإضافية.</li></ul>
+  <h2>أسئلة شائعة</h2>
+  <details><summary>أقدر أعمل فاتورة لمجموعة؟</summary><p>أيوه، بند لكل طالب أو فاتورة واحدة باسم المجموعة.</p></details><details><summary>الضريبة؟</summary><p>الدروس الخصوصية مش بضاعة؛ سيب الضريبة مقفولة إلا لو محاسبك قال غير كده.</p></details><details><summary>أبعت لولي الأمر إزاي؟</summary><p>زر «ابعت على واتساب» بيطلع صورة جاهزة، وتقدر تفتح شات الرقم المسجل.</p></details>
+  <div class="cta">الأداة فوق ↑ — اكتب بياناتك والبنود، والفاتورة تطلع مطبوعة أو صورة على واتساب في دقيقة.</div>
+  <h2>صفحات تانية تفيك</h2>
+  <ul class="related"><li><a href="/fatorti/freelance-invoice/">فاتورة فريلانسر<span>نموذج فاتورة للمستقل: وصف الشغل، عدد الساعات أو المشروع، ضريبة ١٤٪، والمبلغ بالحروف — PDF …</span></a></li><li><a href="/fatorti/free-invoice-app-mobile/">برنامج فاتورة للموبايل مجاني<span>برنامج فواتير عربي للموبايل مجاني: بلا تسجيل، بلا اشتراك، شغال أوفلاين، بيطبع PDF ويبعت صو…</span></a></li><li><a href="/fatorti/invoice-numbering/">ترقيم الفواتير<span>إزاي ترقّم فواتيرك بتسلسل من غير تكرار: بادئة السنة، الأصفار، والاحتفاظ بسجل — والأداة بتر…</span></a></li></ul>
+</article>
+<footer class="site-foot">أداة مجانية من <a href="/fatorti/">«فاتورتي»</a> · <a href="/fatorti/guide/">كل الصفحات</a><br>فاتورة وإيصال جاهز للطباعة — مفيش اعتماد من أي جهة ومفيش إرسال لأي منظومة.</footer>
+<script src="/fatorti/qrcode.js"></script>
+<script src="/fatorti/app.js"></script>
+</body>
+</html>
