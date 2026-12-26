@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mohab-eldafrawy.github.io/fatorti/sitemap.xml
